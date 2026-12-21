@@ -2,6 +2,13 @@
 
 This document provides instructions for downloading the repository, installing the required dependencies, and running the code.
 
+## 0. Contents:
+
+roman_sample: This folder uses modelling to make Roman predictions. It has two sub folders (260924A_demo and wider_sample). 260924A_demo is basically a tutorial (which is great to start with as it has details on how the modelling is done as well as the predictions) and wider_sample is good for later one (previous results are imported here). This folder (and all subfolders) only use top-hat jet.
+
+predictive_modelling_GRB260924A: This folder basically expands upon the other folder, but models with multiple jet structures. 
+
+
 ## 1. Clone the repository
 
 ```bash
